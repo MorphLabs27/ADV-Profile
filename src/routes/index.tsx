@@ -65,6 +65,13 @@ const practiceAreas = [
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85",
     alt: "Profissional de saúde em ambiente clínico",
   },
+  {
+    number: "06",
+    title: "Direito Imobiliário",
+    description: "Orientação em compra e venda de imóveis, contratos, locações, regularização imobiliária e conflitos relacionados a propriedades.",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=85",
+    alt: "Residência moderna representando questões imobiliárias",
+  },
 ];
 
 function Index() {
