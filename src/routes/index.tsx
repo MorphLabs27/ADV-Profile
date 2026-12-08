@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, ArrowUpRight, Menu, MessageCircle, Scale } from "lucide-react";
+import { ArrowDown, ArrowUpRight, MessageCircle, Scale } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
