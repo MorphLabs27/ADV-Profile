@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, MessageCircle, Scale } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Facebook, Instagram, MapPin, MessageCircle, Phone, Scale } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -330,6 +330,87 @@ function Index() {
               <p className="border-l-2 border-[#b99a62] pl-5 font-serif text-[17px] leading-[1.65] text-[#e5d3ae] sm:text-[19px]">
                 Sua filosofia de atuação é simples: conhecimento jurídico, análise estratégica e defesa responsável dos direitos de cada cliente.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#b99a62]/50 to-transparent" />
+
+      <section id="local" className="scroll-mt-32 bg-[#151617] px-5 py-14 sm:px-8 lg:px-14 lg:py-20">
+        <div className="mx-auto max-w-[1320px]">
+          <div className="mb-9" data-reveal>
+            <div className="mb-3 flex items-center gap-3">
+              <span className="h-px w-10 bg-[#b99a62]" />
+              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#c7aa75]">
+                Atendimento e contato
+              </span>
+            </div>
+            <h2 className="font-serif text-[clamp(2.3rem,4.5vw,4rem)] font-normal leading-[1.05] tracking-[-0.035em] text-[#f5f2ec]">
+              Onde o atendimento <span className="text-[#c7aa75]">acontece.</span>
+            </h2>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
+            <div
+              data-reveal
+              className="reveal-item group relative flex min-h-[250px] items-center justify-center overflow-hidden border border-white/10 bg-[#202122] sm:min-h-[300px]"
+            >
+              <div className="absolute inset-0 opacity-20" aria-hidden="true">
+                <div className="absolute inset-0 bg-[linear-gradient(rgba(199,170,117,0.18)_1px,transparent_1px),linear-gradient(90deg,rgba(199,170,117,0.18)_1px,transparent_1px)] bg-[size:34px_34px]" />
+              </div>
+              <div className="relative z-10 flex max-w-xs flex-col items-center px-6 text-center">
+                <span className="mb-4 flex h-12 w-12 items-center justify-center border border-[#b99a62]/60 text-[#c7aa75]">
+                  <MapPin size={22} strokeWidth={1.4} />
+                </span>
+                <h3 className="font-serif text-xl text-white">Localização do escritório</h3>
+                <p className="mt-2 text-[12px] leading-[1.7] text-white/50">
+                  O mapa do Google será exibido aqui após a confirmação do endereço.
+                </p>
+                <span className="mt-5 border border-white/15 px-4 py-2 text-[9px] font-semibold tracking-[0.16em] text-white/40">
+                  MAPA EM BREVE
+                </span>
+              </div>
+            </div>
+
+            <div data-reveal className="reveal-item flex flex-col justify-center border border-white/10 bg-[#101112]/70 p-6 sm:p-8 lg:p-10">
+              <span className="text-[10px] uppercase tracking-[0.24em] text-[#c7aa75]">Atendimento jurídico</span>
+              <h3 className="mt-3 font-serif text-[26px] leading-tight text-white sm:text-[30px]">
+                Vamos conversar?
+              </h3>
+              <p className="mt-3 max-w-xl text-[13px] leading-[1.8] text-white/60">
+                Entre em contato para obter informações sobre o atendimento e esclarecer suas dúvidas iniciais.
+              </p>
+
+              <div className="mt-7 flex flex-col gap-4 border-t border-white/10 pt-6">
+                <div className="flex items-center gap-3 text-[12px] text-white/75">
+                  <Phone size={16} className="shrink-0 text-[#c7aa75]" />
+                  <span>Contato direto com o advogado</span>
+                </div>
+                <a
+                  href="https://wa.me/?text=Olá,%20gostaria%20de%20informações%20sobre%20o%20atendimento%20jurídico."
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-11 w-fit items-center gap-2 border border-[#b99a62] px-5 text-[10px] font-semibold tracking-[0.13em] text-[#d2b77f] transition-colors hover:bg-[#b99a62] hover:text-[#101112]"
+                >
+                  <MessageCircle size={15} />
+                  FALAR PELO WHATSAPP
+                  <ArrowUpRight size={14} />
+                </a>
+              </div>
+
+              <div className="mt-7 border-t border-white/10 pt-5">
+                <span className="text-[9px] uppercase tracking-[0.2em] text-white/40">Redes sociais</span>
+                <div className="mt-3 flex flex-wrap gap-3">
+                  <span className="inline-flex items-center gap-2 border border-white/15 px-4 py-2.5 text-[10px] tracking-[0.1em] text-white/50">
+                    <Instagram size={15} /> INSTAGRAM
+                  </span>
+                  <span className="inline-flex items-center gap-2 border border-white/15 px-4 py-2.5 text-[10px] tracking-[0.1em] text-white/50">
+                    <Facebook size={15} /> FACEBOOK
+                  </span>
+                </div>
+                <p className="mt-2 text-[10px] text-white/35">Os links das redes sociais serão adicionados posteriormente.</p>
+              </div>
             </div>
           </div>
         </div>
