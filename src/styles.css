@@ -178,3 +178,9 @@
     transform: none;
   }
 }
+
+
+/* Ocultar o selo de identificação da Lovable */
+#lovable-badge {
+  display: none !important;
+}
