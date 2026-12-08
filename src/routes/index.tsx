@@ -27,6 +27,7 @@ const navigation = [
   { label: "Início", href: "#inicio" },
   { label: "Áreas de Atuação", href: "#areas-de-atuacao" },
   { label: "Perfil Profissional", href: "#perfil-profissional" },
+  { label: "Local", href: "#local" },
 ];
 
 const practiceAreas = [
