@@ -288,10 +288,10 @@ function Index() {
           src="/Capa%20ADV%20Profile.png"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-35"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-60"
         />
-        <div className="absolute inset-0 -z-10 bg-[#101112]/75" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101112]/80 via-[#101112]/55 to-[#101112]/70" />
+        <div className="absolute inset-0 -z-10 bg-[#101112]/35" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101112]/55 via-[#101112]/30 to-[#101112]/45" />
 
         <div className="mx-auto max-w-[1320px]">
           <div className="mb-8 flex items-center gap-3" data-reveal>
