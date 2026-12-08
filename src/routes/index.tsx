@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, ArrowUpRight, MessageCircle, Scale } from "lucide-react";
+import { useEffect } from "react";
+import { ArrowDown, ArrowRight, ArrowUpRight, MessageCircle, Scale } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -28,7 +29,63 @@ const navigation = [
   { label: "Perfil Profissional", href: "#perfil-profissional" },
 ];
 
+const practiceAreas = [
+  {
+    number: "01",
+    title: "Direito Trabalhista",
+    description: "Orientação e defesa em questões relacionadas às relações de trabalho, direitos e deveres de empregados e empregadores.",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=85",
+    alt: "Profissionais reunidos em ambiente corporativo",
+  },
+  {
+    number: "02",
+    title: "Direito Bancário",
+    description: "Análise de contratos, cobranças, juros e outras questões envolvendo instituições e serviços financeiros.",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=1000&q=85",
+    alt: "Ambiente de trabalho ligado ao setor financeiro",
+  },
+  {
+    number: "03",
+    title: "Direito do Consumidor",
+    description: "Proteção dos direitos do consumidor em relações de compra, contratação de serviços e conflitos de consumo.",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85",
+    alt: "Atendimento e relação de consumo",
+  },
+  {
+    number: "04",
+    title: "Direito Previdenciário",
+    description: "Orientação em benefícios previdenciários, aposentadorias, revisões e questões relacionadas ao INSS.",
+    image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=85",
+    alt: "Documentos organizados sobre uma mesa de trabalho",
+  },
+  {
+    number: "05",
+    title: "Direito da Saúde",
+    description: "Atuação em demandas relacionadas ao acesso à saúde, planos de saúde, tratamentos e direitos dos pacientes.",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85",
+    alt: "Profissional de saúde em ambiente clínico",
+  },
+];
+
 function Index() {
+  useEffect(() => {
+    const elements = document.querySelectorAll<HTMLElement>("[data-reveal]");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 },
+    );
+
+    elements.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <main className="min-h-screen overflow-hidden bg-[#101112] text-[#f5f2ec] selection:bg-[#b99a62] selection:text-[#101112]">
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#101112]/95 backdrop-blur-xl">
@@ -148,7 +205,73 @@ function Index() {
       </section>
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#b99a62]/50 to-transparent" />
-      <div className="sr-only" id="areas-de-atuacao" aria-label="Seção de áreas de atuação, a ser desenvolvida" />
+
+      <section id="areas-de-atuacao" className="relative scroll-mt-32 bg-[#151617] px-5 py-24 sm:px-8 lg:px-14 lg:py-32">
+        <div className="mx-auto max-w-[1320px]">
+          <div className="mb-14 flex flex-col justify-between gap-7 md:mb-16 md:flex-row md:items-end">
+            <div data-reveal className="reveal-item max-w-2xl">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#b99a62]" />
+                <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#c7aa75]">
+                  Como podemos ajudar
+                </span>
+              </div>
+              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] font-normal leading-[1.05] tracking-[-0.035em] text-[#f5f2ec]">
+                Áreas de <span className="text-[#c7aa75]">atuação.</span>
+              </h2>
+              <p className="mt-5 max-w-xl text-[14px] leading-[1.9] text-white/55 sm:text-[15px]">
+                Conheça as principais áreas de atuação e saiba como uma orientação jurídica pode ajudar em cada situação.
+              </p>
+            </div>
+            <p className="max-w-[250px] border-l border-[#b99a62]/60 pl-4 text-[10px] uppercase leading-[1.8] tracking-[0.16em] text-white/40">
+              Atendimento atento às particularidades de cada caso.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            {practiceAreas.map((area, index) => (
+              <article
+                key={area.number}
+                data-reveal
+                style={{ transitionDelay: `${index * 90}ms` }}
+                className="reveal-item group relative flex min-h-[390px] flex-col justify-end overflow-hidden border border-white/10 bg-[#202122] sm:min-h-[420px]"
+              >
+                <img
+                  src={area.image}
+                  alt={area.alt}
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-70"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0c0d0e] via-[#101112]/55 to-[#101112]/10" />
+                <div className="absolute inset-x-0 top-0 h-px origin-left scale-x-0 bg-[#c7aa75] transition-transform duration-500 group-hover:scale-x-100" />
+                <div className="relative z-10 p-7 sm:p-8">
+                  <div className="mb-8 flex items-center justify-between">
+                    <span className="font-serif text-[27px] text-[#c7aa75]">{area.number}</span>
+                    <span className="h-px w-12 bg-[#c7aa75]/70 transition-all duration-500 group-hover:w-20" />
+                  </div>
+                  <h3 className="font-serif text-[27px] leading-tight text-white sm:text-[30px]">{area.title}</h3>
+                  <p className="mt-4 max-w-[390px] text-[13px] leading-[1.85] text-white/65">{area.description}</p>
+                  <a
+                    href="https://wa.me/?text=Olá,%20gostaria%20de%20informações%20sobre%20atendimento%20jurídico."
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-7 inline-flex items-center gap-3 text-[10px] font-semibold tracking-[0.16em] text-[#d2b77f] transition-colors hover:text-white"
+                  >
+                    SAIBA MAIS <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-5 text-[9px] uppercase tracking-[0.2em] text-white/35 sm:text-[10px]">
+            <span>Atuação jurídica especializada</span>
+            <span>Deslize para explorar</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#b99a62]/50 to-transparent" />
       <div className="sr-only" id="perfil-profissional" aria-label="Seção de perfil profissional, a ser desenvolvida" />
     </main>
   );
