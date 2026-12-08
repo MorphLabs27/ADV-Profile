@@ -279,7 +279,60 @@ function Index() {
       </section>
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#b99a62]/50 to-transparent" />
-      <div className="sr-only" id="perfil-profissional" aria-label="Seção de perfil profissional, a ser desenvolvida" />
+
+      <section
+        id="perfil-profissional"
+        className="relative isolate scroll-mt-32 overflow-hidden bg-[#101112] px-5 py-14 sm:px-8 lg:px-14 lg:py-20"
+      >
+        <img
+          src="/Capa%20ADV%20Profile.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-35"
+        />
+        <div className="absolute inset-0 -z-10 bg-[#101112]/75" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101112]/80 via-[#101112]/55 to-[#101112]/70" />
+
+        <div className="mx-auto max-w-[1320px]">
+          <div className="mb-8 flex items-center gap-3" data-reveal>
+            <span className="h-px w-10 bg-[#b99a62]" />
+            <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#c7aa75]">
+              Conheça o profissional
+            </span>
+          </div>
+
+          <div className="grid gap-8 lg:grid-cols-[0.65fr_1.35fr] lg:items-start lg:gap-14">
+            <div data-reveal className="reveal-item">
+              <h2 className="max-w-md font-serif text-[clamp(2.5rem,5vw,4.5rem)] font-normal leading-[1.02] tracking-[-0.035em] text-[#f5f2ec]">
+                Perfil <span className="text-[#c7aa75]">profissional.</span>
+              </h2>
+              <div className="mt-6 h-px w-20 bg-[#b99a62]/80" />
+              <p className="mt-5 text-[11px] uppercase leading-[1.8] tracking-[0.18em] text-white/55">
+                Edigar Mendes
+                <span className="mt-1 block text-[#c7aa75]">Advogado · OAB/BA 99.999</span>
+              </p>
+            </div>
+
+            <div data-reveal className="reveal-item space-y-5 text-[13px] leading-[1.9] text-white/80 sm:text-[14px]">
+              <p>
+                Com uma atuação pautada pela análise técnica, estratégia jurídica e compromisso com resultados, o advogado construiu sua trajetória profissional com foco na compreensão dos direitos e na busca por soluções jurídicas consistentes.
+              </p>
+              <p>
+                Sua experiência envolve a análise criteriosa de contratos, documentos e relações jurídicas, identificando possíveis irregularidades, violações de direitos e oportunidades de defesa.
+              </p>
+              <p>
+                Inscrito na OAB/BA sob o nº 99.999, atua em XXXXXXX e região do XXXXX, com atendimento nas áreas de Direito Trabalhista, Direito Bancário, Direito do Consumidor, Direito Previdenciário, Direito da Saúde e Direito Imobiliário.
+              </p>
+              <p>
+                Cada demanda é conduzida de maneira individualizada, considerando as particularidades dos fatos, a documentação apresentada e os fundamentos legais aplicáveis.
+              </p>
+              <p className="border-l-2 border-[#b99a62] pl-5 font-serif text-[17px] leading-[1.65] text-[#e5d3ae] sm:text-[19px]">
+                Sua filosofia de atuação é simples: conhecimento jurídico, análise estratégica e defesa responsável dos direitos de cada cliente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
