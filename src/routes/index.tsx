@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, Facebook, Instagram, MapPin, MessageCircle, Phone, Scale } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Facebook, Instagram, MapPin, MessageCircle, Phone, Scale } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -415,6 +415,21 @@ function Index() {
           </div>
         </div>
       </section>
+
+      <footer className="border-t border-white/10 bg-[#0c0d0e] px-5 py-6 sm:px-8 lg:px-14">
+        <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
+          <p className="text-[10px] tracking-[0.08em] text-white/40">
+            © 2026 Edigar Mendes Advocacia. Todos os direitos reservados.
+          </p>
+          <a
+            href="#inicio"
+            className="inline-flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.16em] text-white/55 transition-colors hover:text-[#c7aa75]"
+          >
+            Voltar ao início
+            <ArrowUp size={13} />
+          </a>
+        </div>
+      </footer>
     </main>
   );
 }
