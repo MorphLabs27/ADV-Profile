@@ -254,7 +254,7 @@ function Index() {
                 <div className="absolute inset-x-0 top-0 h-px origin-left scale-x-0 bg-[#c7aa75] transition-transform duration-500 group-hover:scale-x-100" />
                 <div className="relative z-10 p-5 sm:p-6">
                   <div className="mb-4 flex items-center justify-between">
-                    <span className="font-serif text-[21px] text-[#c7aa75]">{area.number}</span>
+                    
                     <span className="h-px w-12 bg-[#c7aa75]/70 transition-all duration-500 group-hover:w-20" />
                   </div>
                   <h3 className="font-serif text-[22px] leading-tight text-white sm:text-[24px]">{area.title}</h3>
@@ -274,7 +274,7 @@ function Index() {
 
           <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-[9px] uppercase tracking-[0.16em] text-white/35 sm:text-[10px]">
             <span>Atuação jurídica especializada</span>
-            <span>Deslize para explorar</span>
+            
           </div>
         </div>
       </section>
@@ -409,7 +409,7 @@ function Index() {
                     <Facebook size={15} /> FACEBOOK
                   </span>
                 </div>
-                <p className="mt-2 text-[10px] text-white/35">Os links das redes sociais serão adicionados posteriormente.</p>
+                
               </div>
             </div>
           </div>
