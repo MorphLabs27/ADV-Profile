@@ -206,11 +206,11 @@ function Index() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#b99a62]/50 to-transparent" />
 
-      <section id="areas-de-atuacao" className="relative scroll-mt-32 bg-[#151617] px-5 py-24 sm:px-8 lg:px-14 lg:py-32">
+      <section id="areas-de-atuacao" className="relative scroll-mt-32 bg-[#151617] px-5 py-14 sm:px-8 lg:px-14 lg:py-20">
         <div className="mx-auto max-w-[1320px]">
-          <div className="mb-14 flex flex-col justify-between gap-7 md:mb-16 md:flex-row md:items-end">
+          <div className="mb-8 flex flex-col justify-between gap-4 md:mb-10 md:flex-row md:items-end">
             <div data-reveal className="reveal-item max-w-2xl">
-              <div className="mb-5 flex items-center gap-3">
+              <div className="mb-3 flex items-center gap-3">
                 <span className="h-px w-10 bg-[#b99a62]" />
                 <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#c7aa75]">
                   Como podemos ajudar
@@ -219,7 +219,7 @@ function Index() {
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] font-normal leading-[1.05] tracking-[-0.035em] text-[#f5f2ec]">
                 Áreas de <span className="text-[#c7aa75]">atuação.</span>
               </h2>
-              <p className="mt-5 max-w-xl text-[14px] leading-[1.9] text-white/55 sm:text-[15px]">
+              <p className="mt-3 max-w-xl text-[13px] leading-[1.7] text-white/55 sm:text-[14px]">
                 Conheça as principais áreas de atuação e saiba como uma orientação jurídica pode ajudar em cada situação.
               </p>
             </div>
@@ -228,13 +228,13 @@ function Index() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {practiceAreas.map((area, index) => (
               <article
                 key={area.number}
                 data-reveal
                 style={{ transitionDelay: `${index * 90}ms` }}
-                className="reveal-item group relative flex min-h-[390px] flex-col justify-end overflow-hidden border border-white/10 bg-[#202122] sm:min-h-[420px]"
+                className="reveal-item group relative flex min-h-[270px] flex-col justify-end overflow-hidden border border-white/10 bg-[#202122] sm:min-h-[285px]"
               >
                 <img
                   src={area.image}
@@ -244,18 +244,18 @@ function Index() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0c0d0e] via-[#101112]/55 to-[#101112]/10" />
                 <div className="absolute inset-x-0 top-0 h-px origin-left scale-x-0 bg-[#c7aa75] transition-transform duration-500 group-hover:scale-x-100" />
-                <div className="relative z-10 p-7 sm:p-8">
-                  <div className="mb-8 flex items-center justify-between">
-                    <span className="font-serif text-[27px] text-[#c7aa75]">{area.number}</span>
+                <div className="relative z-10 p-5 sm:p-6">
+                  <div className="mb-4 flex items-center justify-between">
+                    <span className="font-serif text-[21px] text-[#c7aa75]">{area.number}</span>
                     <span className="h-px w-12 bg-[#c7aa75]/70 transition-all duration-500 group-hover:w-20" />
                   </div>
-                  <h3 className="font-serif text-[27px] leading-tight text-white sm:text-[30px]">{area.title}</h3>
-                  <p className="mt-4 max-w-[390px] text-[13px] leading-[1.85] text-white/65">{area.description}</p>
+                  <h3 className="font-serif text-[22px] leading-tight text-white sm:text-[24px]">{area.title}</h3>
+                  <p className="mt-2 max-w-[390px] text-[12px] leading-[1.65] text-white/65">{area.description}</p>
                   <a
                     href="https://wa.me/?text=Olá,%20gostaria%20de%20informações%20sobre%20atendimento%20jurídico."
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-7 inline-flex items-center gap-3 text-[10px] font-semibold tracking-[0.16em] text-[#d2b77f] transition-colors hover:text-white"
+                    className="mt-4 inline-flex items-center gap-2 text-[9px] font-semibold tracking-[0.14em] text-[#d2b77f] transition-colors hover:text-white"
                   >
                     SAIBA MAIS <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
                   </a>
@@ -264,7 +264,7 @@ function Index() {
             ))}
           </div>
 
-          <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-5 text-[9px] uppercase tracking-[0.2em] text-white/35 sm:text-[10px]">
+          <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4 text-[9px] uppercase tracking-[0.16em] text-white/35 sm:text-[10px]">
             <span>Atuação jurídica especializada</span>
             <span>Deslize para explorar</span>
           </div>
